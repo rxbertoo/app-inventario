@@ -1,16 +1,16 @@
-# app_economia
+# App de Control de Inventario
 
-A new Flutter project.
+**App de Control de Inventario** es una **aplicación móvil** desarrollada para la **Secretaría de Economía del Estado de Sonora**, como parte del **proyecto de estadías profesionales (mayo 2024 – agosto 2024)**.
+Su propósito es facilitar la **gestión, control y seguimiento del inventario** de bienes dentro de la dependencia de forma eficiente y accesible desde dispositivos móviles.
 
-## Getting Started
+## Tecnologías principales
 
-This project is a starting point for a Flutter application.
+* **Flutter** – Framework multiplataforma para el desarrollo de aplicaciones móviles con una sola base de código.
+* **Dart** – Lenguaje de programación moderno, optimizado para aplicaciones rápidas y confiables.
+* **Laravel** – Framework backend de PHP utilizado para la creación de la API RESTful y la conexión con la base de datos.
+* **MySQL** – Sistema de gestión de bases de datos relacional utilizado para el almacenamiento y manejo de la información del inventario.
+* **Provider / ChangeNotifier** – Para la gestión del estado y actualización de la interfaz de usuario de manera reactiva.
 
-A few resources to get you started if this is your first Flutter project:
+## Objetivo principal
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Ofrecer una **solución móvil moderna y funcional** para el control de inventarios institucionales, mejorando la trazabilidad, el registro y la organización de los bienes de la Secretaría de Economía del Estado de Sonora.
